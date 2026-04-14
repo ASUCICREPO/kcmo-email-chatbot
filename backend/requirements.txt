@@ -1,0 +1,10 @@
+aiohttp==3.11.18
+httpx==0.28.1
+html2text==2024.2.26
+pyyaml==6.0.2
+python-dotenv==1.1.0
+boto3==1.38.0
+crawl4ai==0.8.5
+playwright==1.51.0
+curl_cffi==0.7.4
+beautifulsoup4==4.13.4

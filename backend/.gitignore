@@ -1,0 +1,17 @@
+node_modules
+
+# Environment config (contains deployment-specific values)
+.env
+
+# TypeScript build output
+*.js
+*.d.ts
+!jest.config.js
+
+# CDK output
+cdk.out/
+.cdk.staging/
+
+# CDK context cache — account/region-specific VPC/subnet lookups.
+# Delete this file when switching AWS accounts before deploying.
+cdk.context.json

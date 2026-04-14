@@ -1,0 +1,77 @@
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# Dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+
+# Next.js
+.next/
+out/
+
+# Production
+/build
+
+# Compiled JavaScript files
+*.js
+!jest.config.js
+*.d.ts
+
+# TypeScript cache
+*.tsbuildinfo
+next-env.d.ts
+
+# OS files
+.DS_Store
+*.pem
+
+# IDE
+.idea
+.vscode
+.kiro
+*.swp
+*.swo
+
+# Environment variables
+.env
+**/.env
+**/.env.local
+**/.env*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Video files (use .gif for demos instead)
+*.mp4
+
+# Test evaluation results
+backend/lambda/response-generator/tests/eval_*
+
+# Vercel
+.vercel
+
+# Crawler output
+backend/output/
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.log
+
+#build files lin
+backend/lib/*.d.ts
+backend/lib/*.js

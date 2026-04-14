@@ -1,0 +1,142 @@
+[
+  {
+    "jobId": "kcmo-information-bulletins",
+    "url": "https://www.kcmo.gov/city-hall/departments/city-planning-development/information-bulletin-ib-index",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 1,
+    "pdfScope": "all",
+    "docScope": "all"
+  },
+  {
+    "jobId": "municode-ch88-zoning-dev-code",
+    "url": "https://library.municode.com/mo/kansas_city/codes/zoning_and_development_code",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch18-building-rehab",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH18BURECO",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch8-air-quality",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH8AIQU",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch26-fire-prevention",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH26FIPRPR",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch39-arterial-impact-fees",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH39ARSTIMFE",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch63-erosion-sediment",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=COORKAMIVOII_CH63ERSECO",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch64-streets-sidewalks",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=COORKAMIVOII_CH64STSIPUPL",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch74-urban-ag-zone",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=COORKAMIVOII_CH74KAREOR_ARTVIURAGZO",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch27-fences-walls",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH27FEWA",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "municode-ch28-floodplain",
+    "url": "https://library.municode.com/mo/kansas_city/codes/code_of_ordinances?nodeId=PTIICOOR_CH28FLMA",
+    "useBrowser": "on",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 3,
+    "pdfScope": "none",
+    "docScope": "host"
+  },
+  {
+    "jobId": "kcmo-short-term-rentals",
+    "url": "https://www.kcmo.gov/programs-initiatives/str",
+    "useBrowser": "auto",
+    "scopeType": "path",
+    "maxPages": 500,
+    "maxDepth": 1,
+    "pdfScope": "all",
+    "docScope": "all"
+  },
+  {
+    "jobId": "kcmo-trash-recycling",
+    "url": "https://www.kcmo.gov/city-hall/departments/trash",
+    "extraSeeds": [
+      "https://www.kcmo.gov/city-hall/trash/weekly-trash-collection",
+      "https://www.kcmo.gov/city-hall/trash/recycling",
+      "https://www.kcmo.gov/city-hall/trash/bulky",
+      "https://www.kcmo.gov/city-hall/trash/leafandbrush",
+      "https://www.kcmo.gov/city-hall/trash-and-recycling/compost",
+      "https://www.kcmo.gov/city-hall/departments/trash/recycling/drop-off-centers",
+      "https://www.kcmo.gov/city-hall/trash-and-recycling/leaf-and-brush-dropoff",
+      "https://www.kcmo.gov/city-hall/trash/waste-tire-drop-off-program"
+    ],
+    "useBrowser": "on",
+    "scopeType": "host",
+    "maxPages": 500,
+    "maxDepth": 0,
+    "pdfScope": "all",
+    "docScope": "all"
+  }
+]

@@ -1,0 +1,382 @@
+{
+  "source_markdown": "kcmo-code-questions-golden-responses.md",
+  "question_count": 47,
+  "questions": [
+    {
+      "id": "C1.1",
+      "category": "Commercial",
+      "subcategory": "General Remodeling",
+      "title": "Home Addition Setback",
+      "inquiry": "I'm working on plans for a home addition, I want to confirm one piece before finalize the drawings. I'm having drawings made to add an addition to the south side of my home at 2708 Jarboe St. I had a survey done and the span from my house to the property line is 28 feet. I read in the eCode that the rules are \"a minimum side yard of 10% of the lot width, often with a maximum required setback of 8 feet from the interior property line.\" So, 10% is 2.8 feet. If I leave 5 feet, will that be acceptable?",
+      "golden_response": "The parcel at 2708 Jarboe St. is designated as infill, meaning the rear minimum setback—per 88-110-07-D(c) of the zoning and development code—is \"25% of the lot depth or a maximum of 30 feet, whichever is less,\" which, in this case, would mandate a 7-foot setback, not a 5-foot one. This is beneficial in that, per IB100—our bulletin on minimum plan submittal requirements for residential projects—section K, item 7, you will not need to fire-rate the wall facing the rear property line (though you may need to fire-rate the wall(s) facing the side property line(s) depending on their proximity to the property line). However, a survey will be required if you choose to maintain the 7-foot setback per IB100, section B."
+    },
+    {
+      "id": "C1.2",
+      "category": "Commercial",
+      "subcategory": "General Remodeling",
+      "title": "Bank Remodel Due Diligence",
+      "inquiry": "I am working on collecting due diligence information for a potential minor remodel at an existing bank. The bank is located at 1837 Grand Blvd, Kansas City, MO. The project will consist of removing existing freestanding furniture to create space to install a millwork banking counter. The counter will be enclosed on either side with a full height wall, and electrical will be run through the wall to connect to the equipment used at the banking counter. To summarize, our scope of work includes: Adding millwork, Minor construction of full height walls, Minor electrical work to power new equipment (no trenching involved). Knowing the scope of work, I assume we will not have to submit for plan review, can you confirm this? Can you also let me know what permits, if any, will need to be pulled to complete this work.",
+      "golden_response": "For the work you are describing, you will need two permits: one for the erection of the walls and installation of the fixtures (the Misc. Renovation to Commercial Building permit) and an electrical permit for the wiring."
+    },
+    {
+      "id": "C1.3",
+      "category": "Commercial",
+      "subcategory": "General Remodeling",
+      "title": "Basement Unit Addition - Sprinklers",
+      "inquiry": "I'm under contract to purchase 1114 E Armour Blvd, Kansas City Missouri, 64109. I already spoke with the zoning dept and confirmed it is a legal 9 unit but also that the zoning allows for up to 13 units. I called a contractor about starting the process to get plans and permits for adding 2 units in the basement but the contractor recommended I check with the codes dept first regarding fire sprinklers. The basement level is just a half flight of stairs down from the parking lot, is approx 10' tall from the floor to the bottom of the joists above, and has large windows which could be configured for proper egress. There were previously dwelling units in the basement at some point, but currently it is only used for storage and not accessible to the residents. It's approx 3,000 SF total. I'd like to add two units in the basement and understand all applicable plans and permits must be filed with the city, so I'm ready to start that process with the contractor but due to the cost and complexity of adding fire sprinklers I wanted to get a quick answer back on whether adding these 2 units would require sprinklers for the 2 new units and/or for the rest of the building as a result of doing this work. Currently the building has fire extinguishers inside a glass case at each hallway landing, but no other fire suppression.",
+      "golden_response": "Sprinklers are required. Either the whole building can be sprinklered or only the basement can be sprinkled but with a two-hour fire separation wall. In either case, it is probably best to consult with a design professional to determine the best course of action given this project's specific circumstances."
+    },
+    {
+      "id": "C1.4",
+      "category": "Commercial",
+      "subcategory": "General Remodeling",
+      "title": "Commercial Remodel - Tractor Supply",
+      "inquiry": "This is with regards to a remodel commercial project at 2201 NW Barry Road, Kansas City, for Tractor Supply Company. We would like to have the following information to initiate the building permit application: Code edition applicable, Is there any need for drawings in hard copies, Type of seal requirement - Wet/Elec, Address to send the hard copies, Fire marshal review separately required or it is part of the building permit, Seismic design fixture/racking requirement if any, Permit expiration in months, Any additional requirements we need to adhere to.",
+      "golden_response": "Code edition applicable: Adopted codes found here. Is there any need for drawings in hard copies: Not enough information to determine. Type of seal requirement: Either. Address to send hard copies: Only electronic copies are accepted for plan submittal. Fire marshal review: We route to the Fire Marshall internally. Seismic design fixture/racking requirement: See IB110-C. Permit expiration: Six (6) months. Additional requirements: See IB110 series for additional information."
+    },
+    {
+      "id": "C2.1",
+      "category": "Commercial",
+      "subcategory": "Permits / Certificates of Occupancy",
+      "title": "Walmart Paint & Sign Remodel - Review Timeframe",
+      "inquiry": "Is the review timeframe for the commercial permit or signage?",
+      "golden_response": "Both the sign and electrical permit would each take approximately 10 business days to process."
+    },
+    {
+      "id": "C2.2",
+      "category": "Commercial",
+      "subcategory": "Permits / Certificates of Occupancy",
+      "title": "Mobile Vending (Food Truck) at 4012 E. 12th St.",
+      "inquiry": "Felipe had come to City Hall to speak with DMD staff about placing a food truck on part of a lot he owns at 4012 E. 12th St.",
+      "golden_response": "The property at 4012 E. 12th St. is zoned B4-5 (heavy commercial). The zoning code classifies sites with food trucks as \"mobile vendor parks;\" this use is permitted outright in a B4-5 district. To see your plan through will require compliance with the following: 88-358 of the zoning and development code, specifically 88-358-02-B. You, the property owner, will need to be the one who applies for, and acquires, the Temporary Use Permit (TUP) as is outlined in 88-358-02-B. TUPs can be applied for in Compass. The truck must be parked on an approvable surface per 88-420-15-C of the zoning and development code. The vendor will need to ensure that they have the necessary approval(s) from the Health Department. Regarding fencing: fences do not require a permit to build and can be built to the property line. Details on fencing standards can be found in IB129."
+    },
+    {
+      "id": "C2.3",
+      "category": "Commercial",
+      "subcategory": "Permits / Certificates of Occupancy",
+      "title": "Plumbing Permit for Existing Bathroom Sink",
+      "inquiry": "I am a new tenant opening a high-end interior design studio in Brookside Plaza and had a quick question regarding permitting. There is an existing bathroom in the space; however, it does not currently have a sink. We would like to add a sink to this existing bathroom. Could you please let me know if a plumbing trade permit would be sufficient for this work, or if any additional permits or approvals would be required?",
+      "golden_response": "If no new plumbing is being installed to accommodate the installation of the sink fixture, then no permit is required. If new plumbing lines must be installed to accommodate the installation of the sink fixture, then a plumbing permit will be required."
+    },
+    {
+      "id": "C2.4",
+      "category": "Commercial",
+      "subcategory": "Permits / Certificates of Occupancy",
+      "title": "Permit Application Type - Guadalupe Centers",
+      "inquiry": "I am working with Guadalupe Centers on a project at 1300 Summit Street. We are ready to apply for two permits. Project 1: Renovation to an existing portion of the building, no change of occupancy. We are renovating a business occupancy portion of the building, adding some office space and adult education spaces. Would this require a full commercial building application, or is a commercial express review possible? Project 2: Interior demolition of existing office building, including MEP and small portion of floor/structure for future new stair. Is the Partial Building Demolition – Commercial the correct application?",
+      "golden_response": "The scope of work for the first project sounds like something we would consider to be a tenant finish remodel, which does require plans. That said, per IB115, it is possible that the plan submittal may be eligible for an express review. You would need to submit the plans first, though, and then, once equipped with the plan number, call the front desk number listed in IB115 to see if the project is express review eligible. I believe you have the correct permit application in mind for the second project."
+    },
+    {
+      "id": "C2.5",
+      "category": "Commercial",
+      "subcategory": "Permits / Certificates of Occupancy",
+      "title": "Change of Occupancy - Cannabis Dispensary",
+      "inquiry": "The applicant is trying to get more clarity on her permit process for her new business at 1012 E 55th Street. She is opening a second Prohibition Cannabis shop at that address. When she went through this process at her first location at 7200 Wornall Road KCMO 64114 she did not have issues going through the permit process. With this location she was told that she is required to change the occupancy from what is currently a Commercial/Non-Office occupancy to a Mercantile occupancy. Since this is the same store as the Wornall location she is wondering why she is required to go through this change in occupancy.",
+      "golden_response": "In short, the change of occupancy is required because—as far as we've been able to tell—the last known use of the building was as an office space for one Merrigan & Co. Under the building code (we currently operate under the 2018 International Building Code (2018 IBC) for commercial properties), office spaces are considered a \"B\" occupancy (details in 2018 IBC Section 304), whereas a dispensary would be considered an \"M\" occupancy (details in 2018 IBC Section 309). Given that these uses of the space are not the same, the building code may have different requirements in terms of things like egress, life-safety systems, etc., all things that a licensed design professional (i.e., an architect) would need to determine and present to City Planning plans review staff in a set of plans. As for the signage, our permit-compliance staff did not find any permit history on record for the wall signs that were erected on the north side of the building."
+    },
+    {
+      "id": "C3.1",
+      "category": "Commercial",
+      "subcategory": "Zoning",
+      "title": "Used Car Dealership - Split Zoning",
+      "inquiry": "I'm reaching out because I am in the final stage of purchasing the property located at 4701 E Truman Rd, and I want to confirm the zoning details before completing the payment. Last year, you kindly informed me that the parcel is split-zoned B4-5 / R-2.5, and that used auto sales are permitted only on the portion zoned B4-5. Before I finalize the transaction, I need to confirm: Can I legally operate my used car dealership ONLY on the B4-5 portion of the lot? Is there any restriction related to the split zoning that would prevent me from placing my vehicles, office, or operations strictly within the commercial (B4-5) area?",
+      "golden_response": "Your understanding is correct. Nothing associated with the used car lot can be placed on the R-zoned property. In discussing with planning staff, it was suggested that it may be worth your while to look into splitting the lots from each other. If this is something of interest to you, I can provide you with more information on how to begin that process. Additionally, in discussing with planning staff, it was brought to my attention that, in order to operate in a new location, you will need to acquire a Special Use Permit."
+    },
+    {
+      "id": "C3.2",
+      "category": "Commercial",
+      "subcategory": "Zoning",
+      "title": "Gravel Parking/Storage Lot - B3-2 Zoning",
+      "inquiry": "I own the property at 119 NE Harlem Rd. I wanted to clarify if I can use the property as a gravel parking lot or as a gravel lot used for storing mobile outdoor sheds. The current zoning is B3-2.",
+      "golden_response": "Per 88-120-03 of the zoning and development code, outdoor storage is not a permitted use on parcels zoned B3."
+    },
+    {
+      "id": "C3.3",
+      "category": "Commercial",
+      "subcategory": "Zoning",
+      "title": "Industrial Site - Overlay District Inquiry",
+      "inquiry": "I'm working on an Industrial preliminary site, and I was wondering about setbacks, landscape strips/buffers, and possible overlay districts that would apply to it. The address is 12101 N Ambassador Dr, Kansas City, MO 64163.",
+      "golden_response": "The lot at 12101 N. Ambassador Dr. is zoned B3-3 (Business). Lot standards for lots zoned B3-3 can be found in 88-120-04 of the zoning and development code. Landscape and screening requirements can be found in 88-425 of the zoning and development code. There are no overlay districts to account for at this property."
+    },
+    {
+      "id": "C3.4",
+      "category": "Commercial",
+      "subcategory": "Zoning",
+      "title": "Occupancy Information - 3405 E 12th St",
+      "inquiry": "I would like to know the permitted occupancy that is setup for a particular building. It has 3 separate units: 3405 E 12th st, 3403 E 12th st, 3401 E 12th st, Kansas City Missouri 64127. I am looking for what type of businesses can set up in those units. I was told the zoning was B2-3, but would like to know the business could occupy it.",
+      "golden_response": "You are correct that the lot is zoned B3-2. Table 120-1, from 88-120-03 of the zoning and development code, lays out the allowed uses for parcels zoned B3-2. Feel free to look it over. I'd be happy to field further questions after you have had to opportunity to look over Table 120-1."
+    },
+    {
+      "id": "C4.1",
+      "category": "Commercial",
+      "subcategory": "Signage",
+      "title": "Monument Sign - Main Street Corridor",
+      "inquiry": "Can you please help me by sending me Ordinance 120783, § 1, 10-4-2012. I am proposing signs to a potential client at 3830-3835 Main Street and I wanted to see what the rules/regulations around a possible Monument sign would be. Would we be allowed to erect a monument sign in between both buildings? It would not be in the public walkway, and it would not block the flow of traffic.",
+      "golden_response": "3830-3835 Main St. lies within the Main Street Corridor Overlay District, and so is subject to the signage regulations found in the Overlay Standards."
+    },
+    {
+      "id": "C4.2",
+      "category": "Commercial",
+      "subcategory": "Signage",
+      "title": "3-Sided Radially Mounted Sign - DX-15 Zoning",
+      "inquiry": "We have another project that is zoned DX-15 Downtown Mixed Use. I am not finding much on this zone unlike the 15 pages B2-2 provided. We have another client that is wanting to install a 3 sided radially mounted sign on their building. Does the Square footage change on a 3 sided sign? The address on this will be 117 W 17th Street, KCMO (Parcel ID 252046). The picture that was provided would place the sign on the Northwest corner of the building.",
+      "golden_response": "This appears to be a multi-tenant office building. The sign proposed in the original email is a projecting wall sign. Projecting wall signs are subject to 88-445-07 (see Row 8 of the table in 88-445-07) and 88-445-08-C of the zoning and development code."
+    },
+    {
+      "id": "C4.3",
+      "category": "Commercial",
+      "subcategory": "Signage",
+      "title": "FIFA Temporary Signage - Multiple Locations",
+      "inquiry": "Will KCMO be allowing temporary signage for FIFA or if it is over the 60 Day threshold will a permanent sign be required? We have a client already requesting for signage on FIFA for their existing buildings. There are 3 different locations and zones: 9201 State Line Road - Zone B2-2, 9400 Ward Parkway - Zone 0-5, 9450 Ward Parkway - Zone UR.",
+      "golden_response": "9201 State Line Road - Zone B2-2: Burns & McDonnell Office Building. Wall signage (to include signage on window exteriors) subject to 88-445-07 (single-purpose building) and 88-445-08-C. Please see Row 9 of the table in 88-445-07. 9400 Ward Parkway - Zone 0-5: Burns & McDonnell Office Building. See above response. 9450 Ward Parkway - Zone UR: Contact planning staff at pod@kcmo.org as the UR plan for this parcel may have a unique set of standards that I may not be privy to."
+    },
+    {
+      "id": "C4.4",
+      "category": "Commercial",
+      "subcategory": "Signage",
+      "title": "Signage & Outdoor Advertising - 7557 NW Cookingham Dr",
+      "inquiry": "I am conducting due diligence on the property located at 7557 NW Cookingham Drive, Kansas City, MO 64163 and am seeking confirmation regarding signage regulations applicable to this site under the Kansas City Zoning & Development Code, Section 88-445. Questions include: Zoning Confirmation, On-Premise Signage Standards, Outdoor Advertising / Off-Premise Signage (Billboards), Buffer requirements, and Permitting & Review Process.",
+      "golden_response": "Zoning designation: B4-5. Details regarding what is permitted regarding on-premise signage can be found in the table in 88-445-07. Pole signs are prohibited. Oversized monument signs would also not be allowed here (min. required acreage is 15 acres, this property is only 10 acres). For sign face area measurement, please see Section 88-445-02. Not eligible for a sign under 88-445-14 as this parcel abuts land zoned AG-R which, per 88-445-14-B1(d), prohibits such signage. 88-445-14-B1(g) also notes outdoor advertising signs are allowed only on M1-5 or M3-5 properties. See 88-445-07 and 88-445-08 for buffer requirements. All plans (if required) and permits are applied for in Compass. Signs do undergo review by planning staff."
+    },
+    {
+      "id": "C4.5",
+      "category": "Commercial",
+      "subcategory": "Signage",
+      "title": "Pylon Sign - Sonesta Essential Hotel",
+      "inquiry": "I am working on a signage package for a new Sonesta Essential at 5701 Longview Road, Kansas City, MO 64137. I would like to propose a hi-rise, but I'm not sure what the zone requirements are for that location. Can you please let me know if a 50' OAH pylon sign is allowable in that area?",
+      "golden_response": "The lot at 5701 Longview Rd. is zoned B3-2 and has a size of 2.611 acres. The use you propose is for an individual building with a minimum of 200 feet of street frontage. Per 88-445-07 of the zoning and development code, a pylon sign of 50' would not be permitted. Your sign would be allowed a maximum of 50sqft in area and 6' in height."
+    },
+    {
+      "id": "C5.1",
+      "category": "Commercial",
+      "subcategory": "General Development",
+      "title": "Townhome Community - Orchards at Shoal Creek",
+      "inquiry": "We are developing a townhome community at 2 NW Shoal Creek Parkway. We haven't started site work yet but I'm just trying to get an understanding of the vertical construction side. Here are a few of the initial questions: When we go for building permits, do townhomes fall under the residential code/process in Kansas City or commercial? What is the process of submitting for and obtaining building permits? Where can I find the permit requirements, i.e. plan submittals, application, etc.? Besides water/sewer tap fees, are there other governmental fees needing to be paid in order to get permits and/or CO?",
+      "golden_response": "Townhomes consisting of two units are considered residential projects, and so are governed under the 2018 IRC and the 2021 IECC. Minimum plan submittal requirements for the 2018 IRC can be found in IB100, while minimum plan submittal requirements for 2021 IECC compliance for residential projects can be found in IB171-RE. Townhomes of three units or more are considered commercial projects, and so are governed under the 2018 IBC and the 2021 IECC. Minimum plan submittal requirements for the 2018 IBC can be found in the IB110 series, while minimum plan submittal requirements for 2021 IECC compliance for commercial projects can be found in IB171-CE. Plans are submitted through Compass for review and approval. Turnaround times can be found on the Planning and Development webpage. Information on fees can be found on the Planning and Development webpage."
+    },
+    {
+      "id": "C5.2",
+      "category": "Commercial",
+      "subcategory": "General Development",
+      "title": "Design Criteria - Frost Depth, Wind Velocities",
+      "inquiry": "I have reached out multiple times requesting Design Criteria information for a project my company is working with a client to build in Kansas City, but I haven't been able to get any of this information so far. The website doesn't provide all the information I have been seeking, for example, frost depth, wind velocities, and exposure categories. I would appreciate any response on whether I need to fully focus on the IBC 2018 for all these parameters I am looking for.",
+      "golden_response": "For information on minimum plan submittal requirements for residential projects, please see Information Bulletins (IBs) 100 and 171-RE, our bulletins on 2018 IRC compliance and 2021 IECC compliance, respectively. For information on minimum plan submittal requirements for commercial projects, please see the IB110 series and IB171-CE, our bulletins on 2018 IBC compliance and 2021 IECC compliance, respectively. The IB Index can be accessed here."
+    },
+    {
+      "id": "C5.3",
+      "category": "Commercial",
+      "subcategory": "General Development",
+      "title": "Steel Building Permitting - 911 Blue Ridge Road",
+      "inquiry": "We have a client that wanted us to reach out. A few questions before we can finalize deal with him. 911 Blue Ridge Road Missouri 64137. Building is a galvanized steel building 60x100x17 garage storage. We carry generic drawings. 14 gauge 2 1/2 x 2 1/2 tubing 29 gauge panels, 140 MPH + 35 PSF Certified standard certification. Questions: Do you require site specifics or are generic drawing sufficient? Any specific foundation specs for that address? What fees do you need?",
+      "golden_response": "Here is what you need to know about the development process for the construction of a commercial storage building: Plans need to be submitted in accordance with IB110-C, our minimum plan submittal requirements for commercial buildings. Plans need to be sealed by a Missouri-licensed design professional. It sounds like the plans that you have on hand may be sufficient. Plans also need to adhere to the 2010 International Energy Conservation Code; minimum plan submittal requirements can be found in IB171-CE. Foundation details can be found in IB110-C. The building must also adhere to the metal building standards outlined in the attached \"Metal Building Checklist\" document. A few things to keep in mind about this site—911 E. Blue Ridge Blvd.—in particular: This parcel is split-zoned M1-5/R-80 (light industrial and residential). Indoor warehousing is not permitted in any residential zoning district; indoor warehousing is permitted outright in districts zoned M1. This parcel is in the floodplain. Some of this parcel lies directly in the floodway, a non-buildable area; some of this parcel lies in the 100-year floodplain, an area that is very difficult to build in; some of this parcel lies in the 500-year floodplain, an area that can be built in."
+    },
+    {
+      "id": "C5.4",
+      "category": "Commercial",
+      "subcategory": "General Development",
+      "title": "Accessory Storage Structure - 5901 NE 96th Street",
+      "inquiry": "I have a question pertaining to 5901 NE 96th Street, which is a nursery/landscape business. We would like to see if there are any general prohibitions against placing an approximately 1200 sf accessory storage structure on this site. We intend to submit a permit providing details on the nature, type, placement, etc. of this structure, but we don't want to expend a lot of energy gathering all the information to submit for a permit if we are going to encounter other obstacles that would prevent it from getting off the ground.",
+      "golden_response": "Construction of a new 1,200sqft outbuilding should be permissible on the parcel at 5901 NE 96th St. The outbuilding would be considered a new commercial structure, and so would require full plans be submitted per IB110-C and IB171-CE."
+    },
+    {
+      "id": "R1.1",
+      "category": "Residential",
+      "subcategory": "General Remodeling",
+      "title": "Setback Requirements - 507 NW Sagamore Lane",
+      "inquiry": "I am writing to request the specific setback requirements for the property located at 507 NW Sagamore Lane, Kansas City, MO 64116. According to the city's parcel viewer, this lot is zoned R-6. I am specifically looking for the following information regarding the possibility of building a house on this vacant lot: Front Yard Setback, and whether \"neighborhood averaging\" applies, Side Yard Setbacks, Rear Yard Setback, Maximum Lot Coverage, Is a 100% replacement area needed for the septic system.",
+      "golden_response": "The parcel at 507 NW Sagamore Ln. is designated as infill, meaning that setbacks would actually be determined by 88-110-07 of the zoning and development code. As for the septic system, whether or not a 100% replacement area is needed will depend on what your design requires and what code you follow. It should be left to a design professional to determine these needs."
+    },
+    {
+      "id": "R1.2",
+      "category": "Residential",
+      "subcategory": "General Remodeling",
+      "title": "SIP Panel Construction",
+      "inquiry": "I am trying to find the building codes for SIP panel construction and see if these panels meet the current requirements of KCMO.",
+      "golden_response": "I was able to double-check with a plan reviewer for clarification. They stated that SIP construction is allowed."
+    },
+    {
+      "id": "R1.3",
+      "category": "Residential",
+      "subcategory": "General Remodeling",
+      "title": "Firewall Inspection - House to Garage",
+      "inquiry": "My question is do I have to have the firewall between the house and the garage inspected? I don't feel like we have done anything against code, but the inspector said we need to call it in, and my sheetrocker is confused. They do roughly 30-40 houses a month all over Kansas City and never call in an inspection for the drywall. I want to know is this inspector accurate? Is he referring to maybe a commercial application? Do you inspect the drywall from house to garage?",
+      "golden_response": "Good afternoon after looking into the plans the inspector is 100% correct it will need a fire wall assembly inspection, which would be a 2 part inspection first the framing then the screw pattern of the 5/8th fire rock that yours plans show on both sides. If this was just one layer of 5/8th that goes in the garage between garage and dwelling unit it would just be verified on the building final. But for this address the architect has drawn a 1hr fire wall separation between the garage and house detailed on pages eca2,a101,and a300."
+    },
+    {
+      "id": "R1.4",
+      "category": "Residential",
+      "subcategory": "General Remodeling",
+      "title": "Bath Fan Venting into Attic",
+      "inquiry": "DIY remodel of bathroom, replacing tub with shower. Sometime in the past (1940s-70s?) they remodeled and put in a bath fan above tub that vented openly into attic (which was acceptable back then). That is no longer up to code as I understand it. However, would that be grandfathered in? There is a standard window in bathroom so I understand I don't have to have vent. If vented out wall, it won't be 3' from window (which is code as I understand it) because bathroom is so small. Bottom line, would putting in new bath fan venting into attic be grandfathered in? If not, I will not have a bath fan since the window is bigger than 3 sq ft (per code) and one is not necessary.",
+      "golden_response": "No, a new or replaced bath fan cannot vent into the attic. That was allowed decades ago, but under IRC 2018 and KCMO, any new mechanical ventilation must discharge outdoors. Grandfathering only applies if you leave the old setup completely untouched. Grandfathering does NOT apply if you install, replace, or modify the fan as part of your remodel. A bath fan is NOT required if: You have an operable window ≥ 3 sq ft, with ≥ 1.5 sq ft openable (IRC R303.3). If you choose to install a fan, it must: Vent outdoors (roof or compliant wall termination), Meet required clearances (including the 3-ft rule from openings)."
+    },
+    {
+      "id": "R1.5",
+      "category": "Residential",
+      "subcategory": "General Remodeling",
+      "title": "Nailing Pattern Code Reference",
+      "inquiry": "The next question I have for you though is about the additional blocking Brad was told by Daniel that we need to add for a 6, 12 nailing pattern; will you point me to the portion of the current code KC is using that this falls under? I'll need it in order to explain to the homeowner what the additional costs and change order will be for.",
+      "golden_response": "Please see 2018 IRC602.3 for details on nailing patterns."
+    },
+    {
+      "id": "R2.1",
+      "category": "Residential",
+      "subcategory": "ADUs/Detached Structures/Garages",
+      "title": "Detached Garage Requirements",
+      "inquiry": "I would like to inquire about all information needed to have a 1 car detached garage put up on my property. What are requirements, for locations, size, permits, cost, plans, and all other details?",
+      "golden_response": "A detached accessory structure requires plans be submitted for review and approval prior to the issuance of the necessary building and trade permits. Detached accessory structures, such as a garage, need to be built to the standards outlined in the 2018 International Residential Code (2018 IRC) and, if conditioned, the 2021 International Energy Conservation Code (2021 IECC). For a full rundown of minimum plan submittal requirements for 2018 IRC and 2021 IECC compliance, please see information bulletins 100 and 171-RE, respectively. Per our permit-exempt work webpage, if a garage/shed/carport/similar structure, not intended for the function of anything other than storage, is less than 200sqft in area, no plan submittal or permitting is required. Regardless of if plans and permitting are required, all detached accessory structures must be compliant with the zoning regulations found in IB122."
+    },
+    {
+      "id": "R2.2",
+      "category": "Residential",
+      "subcategory": "ADUs/Detached Structures/Garages",
+      "title": "Setback and Easements - 9325 Madison Avenue",
+      "inquiry": "Could you please call me directly. I would like to verify Setback and Easements on a customer's property: 9325 Madison Avenue KCMO 64114.",
+      "golden_response": "My map does not show any easements present on the parcel at 9325 Madison Ave. As for setbacks for detached accessory structures, please see IB122."
+    },
+    {
+      "id": "R2.3",
+      "category": "Residential",
+      "subcategory": "ADUs/Detached Structures/Garages",
+      "title": "Deck and Screened Porch - Survey Requirements",
+      "inquiry": "I'm planning a residential project at a home in Kansas City, MO (ZIP 64157) and want to confirm what site documentation you will require at permit submittal. Scope (attached to the house): 14' x 24' deck (composite decking, aluminum guard/handrails), 14' x 16' gable roof over a screened-in porch area (covered/screened area attached to the dwelling). The structure will be more than 10 feet from the property line (based on KCMO GIS and my measurements). Could you please confirm whether this project can be submitted with a site plan / KCMO GIS documentation, or if a sealed/staked survey is required?",
+      "golden_response": "For information on minimum plan submittal requirements for residential projects, please see IB100, our bulletin on residential plan submittal requirements. Per IB100, Part B, a sealed survey is required if new construction is taking place less than ten (10) feet from a property line. If the project will be greater than ten (10) feet from the property line, a site plan is all that is required."
+    },
+    {
+      "id": "R2.4",
+      "category": "Residential",
+      "subcategory": "ADUs/Detached Structures/Garages",
+      "title": "Detached Garage Setbacks",
+      "inquiry": "Proposing a detached garage 36' Long x 30' Wide. What are the boundary set backs off P/L.?",
+      "golden_response": "Please review IB122 for information on setbacks for residential detached accessory structures."
+    },
+    {
+      "id": "R2.5",
+      "category": "Residential",
+      "subcategory": "ADUs/Detached Structures/Garages",
+      "title": "Attached or Detached Garage - Requirements",
+      "inquiry": "I'm reaching out per an email received from Jessica Westfall that advised this was the email to send to regarding permitting process and code requirements for either a detached or attached garage. I see that there is a current build in my neighborhood at 1106 NE 115th Terr KC,MO 64155. I'm just beginning to research my options for a building but wasn't able to locate city requirements and limitations of materials, heights, etc.",
+      "golden_response": "This will depend on various factors. Will this be an addition to a primary structure, or are you building on a vacant lot? More can be seen in Information Bulletin (IB) 122. The garage will need to maintain a distance of at least 10 feet from the house and any other structure. Additional zoning information pertaining to adjacent properties can be found in IB122, our bulletin for garages and sheds. Please keep in mind that plans and a permit are required if the garage is going to be larger than 200sqft in size. Please submit plans for approval before pulling a building permit. Plan submission requirements can be found in Information Bulletin (IB) 100. If the garage will be conditioned or have lighting, the energy code will be prompted. Please see Information Bulletin (IB) 171-RE for Energy Code requirements. Submit plan via CompassKC > Apply > Plan > Search \"Detached Residential Accessory Building\". Once your plan is approved, permits can be pulled. You can act as your own trades person, please see Information Bulletin (IB) 146 for more."
+    },
+    {
+      "id": "R3.1",
+      "category": "Residential",
+      "subcategory": "General Development",
+      "title": "New Residential Build Permit Process",
+      "inquiry": "This is Suma Design, Inc. and we are looking to build in Kansas City and we need to know what the process is for New Residential Build Permit. Is there a permit to fill out, for I did not see one on line. I found the Permit Fee Calculator. Please send me the application and a schedule of the build process or schedule and please explain how you are basing the permit on.",
+      "golden_response": "For information on minimum plan submittal requirements for residential projects, please review Information Bulletins 100 and 171-RE, our bulletins on 2018 IRC compliance and 2021 IECC compliance, respectively. Plans must be submitted, reviewed, and approved prior to the issuance of the building and trade permits, as these permits are pulled from under the approved plan case. For new builds, the plan application you would file is the one in Compass titled \"Construction of a New Single Family Home.\" Information on plan review times can be found on this webpage."
+    },
+    {
+      "id": "R3.2",
+      "category": "Residential",
+      "subcategory": "General Development",
+      "title": "Demolition and Rebuild - 6931 Prospect Ave",
+      "inquiry": "I have a number of questions regarding and first steps I need to take regarding demolition and rebuild for 6931 Prospect Ave. 1. Is it possible to work with one Person if not who are the correct people I should speak with and in what order? 2. I have a General Contractor for the demo, are there preferred Plumbers, Architects, Surveyors that KCMO prefers to work with? 3. What is allowed for rebuild in this area?",
+      "golden_response": "1.) I am happy to be a point of contact in assisting you in your development process. I am attaching IB 107 Demolition Permit and Inspections. This should answer questions about the demolition process and inspections. 2.) The city is unable to recommend design professionals, as that would be considered favoritism. 3.) The property at 6931 Prospect is zoned B3-2, and allowable uses for this site can be found on the zoning and development code website linked here."
+    },
+    {
+      "id": "R3.3",
+      "category": "Residential",
+      "subcategory": "General Development",
+      "title": "Home Addition - Setback from Property Line",
+      "inquiry": "The owner of this property is considering adding on the east side of the home. KCMO parcel viewer shows the yellow property line and the red lot line. Can we do an addition maintaining 8' setback from the yellow property line? Does the lot line come into play?",
+      "golden_response": "Your parcel is zoned R-6. Please use the link here to the zoning and development code to see the lot and building standards. Utilizing this and your sealed survey will give your design professional the appropriate dimensions."
+    },
+    {
+      "id": "R3.4",
+      "category": "Residential",
+      "subcategory": "General Development",
+      "title": "Single-Family Infill Construction - Stormwater Requirements",
+      "inquiry": "I am preparing for future single-family construction on two vacant parcels in Kansas City and would like clarification on a few code-related items. Properties: 2205 NE 39th Terrace, 3912 N Jackson Ave. 1. For a standard single-family home on these infill lots, will a separate stormwater review, detention, or engineered stormwater plan be required, or is stormwater handled as part of the normal building permit process? 2. Can single-family infill homes on these parcels be submitted directly for building permit through CompassKC, or is any separate site plan or development plan approval required prior to building permit submission? 3. Are there any additional code requirements or common issues specific to infill lots in this area that could delay permit approval?",
+      "golden_response": "For residential development details, please review IB100, our bulletin on compliance with the 2018 International Residential Code, and IB171-RE, our bulletin on compliance with the 2021 International Energy Conservation Code (2021 IECC). IB100 will contain a list of minimum plan submittal requirements. If a stormwater review is not mentioned in IB100, then one should not be required for SFH development. A link to our bulletin index can be found here: https://www.kcmo.gov/city-hall/departments/city-planning-development/information-bulletin-ib-index"
+    },
+    {
+      "id": "R3.5",
+      "category": "Residential",
+      "subcategory": "General Development",
+      "title": "Exterior Wall Sheathing Requirements",
+      "inquiry": "I am writing to request clarification regarding the International Residential Code (IRC) requirements for exterior wall sheathing as adopted by Kansas City. Specifically, I am seeking confirmation on whether exterior walls are required to have a solid, stable, and nailable surface for the proper installation of exterior wall coverings.",
+      "golden_response": "There is no code reference in the 2018 IRC for cardboard type material to be used as wall sheathing. Please refer to 2018 IRC table R602.3(3) for wall sheathing requirements."
+    },
+    {
+      "id": "R4.1",
+      "category": "Residential",
+      "subcategory": "Permits/Certificate of Occupancy",
+      "title": "Handrail Installation - Apartment Complex",
+      "inquiry": "I am currently bidding a hand rail install for an apartment complex in Kansas City MO. The address is 5300 Longview Rd Kansas City MO 64137. The property is wanting me to install hand rail around the side walks and short stair areas leading to the units. It was an old office building that has turned to a apartment complex so it is a unique but ground level layout. What are my requirements for installing handrail on the property? Do I need a permit? Is it considered commercial install?",
+      "golden_response": "The city follows the 2018 International Residential Code, Chapter 3 R311.7.8 Handrails. Drawings will need to comply with these guidelines. Please apply for the \"Miscellaneous Renovation to Commercial Building\" permit."
+    },
+    {
+      "id": "R4.2",
+      "category": "Residential",
+      "subcategory": "Permits/Certificate of Occupancy",
+      "title": "Carport Permit Requirements",
+      "inquiry": "We recently moved to Kansas City Missouri and bought a home. We have private driveway along the side of our house to the back of our property. We would like to build a freestanding carport from a single car cedar pergola style kit ordered from Home Depot. My plan is to put this 12' x 20' kit together at the backend of the driveway with the help of a handy man. My question is: Does this project require a permit? If yes, where can I find the type of permits required?",
+      "golden_response": "A carport of that size will require plans be submitted for review and approval prior to the issuance of the required building permit, as only carports of under 200sqft in size are exempt from permitting. You would submit plans in Compass under a \"Detached Residential Accessory Building\" plan application. Once plans are approved, you would be able to acquire the building permit. Regardless of size and permitting requirements, any carport will need to comply with the zoning regulations found in IB122."
+    },
+    {
+      "id": "R4.3",
+      "category": "Residential",
+      "subcategory": "Permits/Certificate of Occupancy",
+      "title": "Revised Plans Upload Process",
+      "inquiry": "I uploaded a revised set of plans for permit CPBR-2024-02015 last week. I attached it to the permit attachments as there was no way to add attachments to the plans section. I wasn't sure how long it generally took to review plan changes and wanted to make sure I uploaded it to the correct section. If I need to upload it to the plans section, I am happy to do so, but I need to know how to upload it there. The plan number for the project is CRBR-2024-21277. The address of the project is 111 E 51st Terr, KCMO.",
+      "golden_response": "I opened the plans and allowed for new submittals. Please submit your revised set of plans to the plan and not the permit. Submitting them through the permit won't make them visible or reviewable. Please let me know if you need anything else."
+    },
+    {
+      "id": "R4.4",
+      "category": "Residential",
+      "subcategory": "Permits/Certificate of Occupancy",
+      "title": "Container Home - Plumbing Permit Timing",
+      "inquiry": "I left you a message yesterday regarding some questions that I had about starting the water and sewer construction. I have obtained a container company that has engineering plans and experience with communicating with various building code departments. I do not have the preliminary plans yet. My question is, Can the plumber start the utility work while the logistics are worked out with the plans for the building? I would like to do this project in phases if possible. I do want the water/sewer work started soon.",
+      "golden_response": "Per our discussion, the City Planning and Development Department will not issue plumbing permits until plans for a new home have been approved and a building permit is issued. I see from your attached proposal that one of the companies you are working with is Custom Container Living. Robert Wagoner with Custom Container Living has had two container homes approved for permitting in Kansas City, Missouri and he is familiar with the requirements. If you select that company Mr. Wagoner should be able to assist you with plan submittal. There are manufacturers who will outfit a container in a factory setting. If you choose that option you must submit plans approved by the Missouri Public Service Commission as well as a foundation plan that has been sealed by a Missouri Licensed Engineer."
+    },
+    {
+      "id": "R4.5",
+      "category": "Residential",
+      "subcategory": "Permits/Certificate of Occupancy",
+      "title": "Express Review Process",
+      "inquiry": "I have an ongoing plan review under CRBR-2025-21590 for changes to a previously approved plan. During the latest review, it was not approved so I am gathering the corrected documents and cover letter to resubmit this for review, but I would like to request an 'Express Review'. I reviewed IB115 regarding this, but I was a little confused on the process. Just to confirm - once I have all of my documents ready to resubmit, do I first reach out to the original plan examiner (in this case, Claire Shupert), or do I call (816) 513-1500? Do I upload the documents to CompassKC first, before calling/contacting them, or after? Since this didn't start as an express review, can it be changed to one?",
+      "golden_response": "Before scheduling an Express Review, a plan application must be made in CompassKC, with files uploaded and a case number ready. Appointments for resubmittal reviews, deferrals, and changes to previously approved plans must be made with the original Plans Examiner. Please reach out to Claire Shupert to arrange for this express review request. (816) 513-1503, Claire.Shupert@kcmo.org"
+    },
+    {
+      "id": "R5.1",
+      "category": "Residential",
+      "subcategory": "311/Miscellaneous",
+      "title": "Records Request - Code Violations and Permits",
+      "inquiry": "For the property located at 5925 Crescent Avenue, Kansas City, Missouri 64133, please provide copies of the following: any Open or outstanding code violations (tall grass, junk in the yard, etc) and associated invoices, copies any open, expired, or otherwise outstanding building permits and building code violations, along with corresponding invoices.",
+      "golden_response": "If you want city staff to provide these documents please submit a records request to obtain the information/document(s) that you are seeking through the City's Sunshine Law Request online portal here: Sunshine Law Request | KCMO.gov - City of Kansas City, MO so that it can be routed to the appropriate City staff to assist you. You can also find these documents yourself from the City's webpage (www.kcmo.gov) by following these directions: 1. Select CompassKC (middle of the page) 2. Select the green box (Navigator) (middle of page) 3. Select \"Search Public Records\" (No logon needed for this function) 4. In the section \"Search\" – Select the type of document you are seeking or leave blank to search for all 5. In the fill box after \"for\" – enter in the address (i.e., 5925 Crescent Avenue) 6. Select \"Search\" 7. You can also look in the attachments tab to see form versions of the documents."
+    },
+    {
+      "id": "R5.2",
+      "category": "Residential",
+      "subcategory": "311/Miscellaneous",
+      "title": "Tenant-Landlord Dispute",
+      "inquiry": "Hello I'm blessed to have a place to live this far although it has not been quite like my other rentals. This lady is slum, disregard of rules like calling before showing up. The latest is a whole microwave including the cabinet fell on me and it took her 3 weeks to come out up a single cabinet and it's a disaster. I believe I have chipping paint. There's a variety of problems that she never takes seriously. To her it's all my fault she'll have a reason to blame me. My address is 3011 e 36th Street KCMO.",
+      "golden_response": "I'm sorry to hear about your circumstances. Unfortunately, this inbox does not field complaints, nor does it deal with tenant-landlord disputes. This inbox is for solely for inquiries regarding the development process. It may be worth your time to reach out to our Housing Department, as they are equipped with resources to assist tenants who are dealing with issues similar to what you are experiencing."
+    },
+    {
+      "id": "R5.3",
+      "category": "Residential",
+      "subcategory": "311/Miscellaneous",
+      "title": "Pig Permit",
+      "inquiry": "How do I apply for a pig permit. She's a kunkun pig that's a family pet. She plays fetch and plays.",
+      "golden_response": "While a permit is not required for the keeping of domesticated swine, adherence to Sec. 14-12 of the municipal code is required."
+    },
+    {
+      "id": "R5.4",
+      "category": "Residential",
+      "subcategory": "311/Miscellaneous",
+      "title": "RV Parking Rules",
+      "inquiry": "I have recently purchased 3023 3025 Cleveland ave and wanted to confirm rv rules. I understand I can park up to 3 RVs on my property if they, set behind main house and need to reside on concrete pad? Can you confirm this understanding and any other placement guidelines?",
+      "golden_response": "That appears to align with the code. Please double check by looking over 48-35 and 48-41 of the code of ordinances."
+    },
+    {
+      "id": "R5.5",
+      "category": "Residential",
+      "subcategory": "311/Miscellaneous",
+      "title": "Vacant Building Security",
+      "inquiry": "Property in Question: 6515 Independence Avenue 64125 (The Baha'i Center). We have recently temporarily closed down the property in order that we might conduct a comprehensive inspection of the building. We want to know what we need to do to prevent vandalism to the vacant building. We are concerned about theft, and we are concerned about people entering the building, camping in the building and starting a fire.",
+      "golden_response": "No permit is needed to board up a vacant building. You will need to contact a board-up service that will secure all exterior openings. A board-up refers to the act of using plywood to cover broken windows, doors, or other openings in a building. It helps keep weather, debris, and trespassers out until glass replacement or restoration can be completed. If you have any permitting or code questions regarding building renovations, please feel free to contact us."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+version: 0.2
+
+# ============================================================
+# KCMO Chatbot — CDK Deployment Buildspec
+# Deploys 3 stacks in order:
+#   1. KcmoChatbotCrawlerStack  (ECS crawler, S3 bucket, purge Lambda)
+#   2. EmailIngestionStack       (SES, SQS, email Lambdas)
+#   3. KcmoChatbotKBStack        (Bedrock KB, response generator, KB sync)
+#
+# Required CodeBuild env vars (set by deploy.sh):
+#   AWS_ACCOUNT, AWS_REGION, VPC_ID,
+#   INBOUND_EMAIL_ADDRESS, OUTBOUND_EMAIL_ADDRESS, STAFF_REVIEW_EMAIL,
+#   CRAWLER_SCHEDULE, KB_PURGE_SCHEDULE, KB_SYNC_DOCS_SCHEDULE, KB_SYNC_ADMIN_SCHEDULE
+# ============================================================
+
+env:
+  variables:
+    NODE_VERSION: "22"
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: $NODE_VERSION
+    commands:
+      - echo "Installing CDK CLI..."
+      - npm install -g aws-cdk
+      - echo "CDK version $(cdk --version)"
+
+  pre_build:
+    commands:
+      - echo "Setting up CDK environment..."
+      - export CDK_DEFAULT_ACCOUNT=$AWS_ACCOUNT
+      - export CDK_DEFAULT_REGION=$AWS_REGION
+      - echo "Account:$AWS_ACCOUNT Region:$AWS_REGION VPC:$VPC_ID"
+
+      # Validate VPC
+      - echo "Validating VPC..."
+      - aws ec2 describe-vpcs --vpc-ids $VPC_ID --query 'Vpcs[0].State' --output text
+
+      # Install CDK project dependencies
+      - cd backend
+      - echo "Installing CDK dependencies..."
+      - npm ci
+
+      # Generate .env from CodeBuild environment variables (ephemeral — destroyed with container)
+      - echo "Generating .env for CDK synth..."
+      - echo "INBOUND_EMAIL_ADDRESS=$INBOUND_EMAIL_ADDRESS" > .env
+      - echo "OUTBOUND_EMAIL_ADDRESS=$OUTBOUND_EMAIL_ADDRESS" >> .env
+      - echo "STAFF_REVIEW_EMAIL=$STAFF_REVIEW_EMAIL" >> .env
+
+      # Build CDK context flags (reused by synth + deploy)
+      # Cron expressions contain spaces, so each value is quoted individually.
+      - echo "Schedule context — crawler:$CRAWLER_SCHEDULE purge:$KB_PURGE_SCHEDULE docs:$KB_SYNC_DOCS_SCHEDULE admin:$KB_SYNC_ADMIN_SCHEDULE"
+
+      # Bootstrap CDK (idempotent — safe to run every time)
+      - echo "Bootstrapping CDK..."
+      - npx cdk bootstrap aws://$AWS_ACCOUNT/$AWS_REGION
+      - echo "CDK bootstrap complete"
+
+      # Synthesize all stacks to catch errors early
+      - echo "Synthesizing stacks..."
+      - npx cdk synth -c vpcId=$VPC_ID -c "crawlerSchedule=$CRAWLER_SCHEDULE" -c "kbPurgeSchedule=$KB_PURGE_SCHEDULE" -c "kbSyncDocumentsSchedule=$KB_SYNC_DOCS_SCHEDULE" -c "kbSyncAdminResponsesSchedule=$KB_SYNC_ADMIN_SCHEDULE" --quiet
+      - echo "Synth complete — no errors"
+
+  build:
+    commands:
+      - echo "Deploying KcmoChatbotCrawlerStack..."
+      - npx cdk deploy KcmoChatbotCrawlerStack -c vpcId=$VPC_ID -c "crawlerSchedule=$CRAWLER_SCHEDULE" -c "kbPurgeSchedule=$KB_PURGE_SCHEDULE" -c "kbSyncDocumentsSchedule=$KB_SYNC_DOCS_SCHEDULE" -c "kbSyncAdminResponsesSchedule=$KB_SYNC_ADMIN_SCHEDULE" --require-approval never --outputs-file ../cdk-outputs-crawler.json
+      - echo "CrawlerStack deployed"
+
+      - echo "Deploying EmailIngestionStack..."
+      - npx cdk deploy EmailIngestionStack -c vpcId=$VPC_ID -c "crawlerSchedule=$CRAWLER_SCHEDULE" -c "kbPurgeSchedule=$KB_PURGE_SCHEDULE" -c "kbSyncDocumentsSchedule=$KB_SYNC_DOCS_SCHEDULE" -c "kbSyncAdminResponsesSchedule=$KB_SYNC_ADMIN_SCHEDULE" --require-approval never --outputs-file ../cdk-outputs-email.json
+      - echo "EmailIngestionStack deployed"
+
+      - echo "Deploying KcmoChatbotKBStack..."
+      - npx cdk deploy KcmoChatbotKBStack -c vpcId=$VPC_ID -c "crawlerSchedule=$CRAWLER_SCHEDULE" -c "kbPurgeSchedule=$KB_PURGE_SCHEDULE" -c "kbSyncDocumentsSchedule=$KB_SYNC_DOCS_SCHEDULE" -c "kbSyncAdminResponsesSchedule=$KB_SYNC_ADMIN_SCHEDULE" --require-approval never --outputs-file ../cdk-outputs-kb.json
+      - echo "KBStack deployed"
+
+  post_build:
+    commands:
+      - echo "Verifying stack outputs..."
+      - aws cloudformation describe-stacks --stack-name KcmoChatbotCrawlerStack --query 'Stacks[0].Outputs' --output table
+      - aws cloudformation describe-stacks --stack-name EmailIngestionStack --query 'Stacks[0].Outputs' --output table
+      - aws cloudformation describe-stacks --stack-name KcmoChatbotKBStack --query 'Stacks[0].Outputs' --output table
+      - echo "All 3 stacks deployed successfully"
+
+artifacts:
+  files:
+    - cdk-outputs-crawler.json
+    - cdk-outputs-email.json
+    - cdk-outputs-kb.json
+  discard-paths: yes
